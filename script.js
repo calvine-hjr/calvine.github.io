@@ -12,12 +12,6 @@ function toggleMenu() {
     }
 }
 
-function useLocalPhoto(image, file) {
-    image.onerror = null;
-    image.src = file;
-    image.alt = 'Illustration of the lounge offerings';
-}
-
 function filterProducts(category) {
     let products = ['books', 'cafe', 'space'];
     for (let i = 0; i < products.length; i++) {
